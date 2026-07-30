@@ -1,6 +1,6 @@
   ## Hi there 👋
 # 💫 About Shahid Mangole (Me)
-👋 Hi, I'm Shahid Mangole<br>🎓 Software Development Engineer from  India 🇮🇳<br>💻 I love building Scalable Systems and Apps using Node.js, NestJS,<br> TypeScript, PostgreSQL, Spring Boot, Java, Docker, Microservices & Kafka<br>🌱 Currently diving deep into AI, Agentic AI & Backend Engineering<br>🔭 Working on solving real-world problems <br>📫 Reach me at: shahidmmangole7864@gmail.com<br>⚡ Fun fact: I debug faster with chai ☕ than with a debugger 😄 
+👋 Hi, I'm Shahid Mangole<br>🎓 Software Development Engineer from  India 🇮🇳<br>💻 I love building Scalable Systems and Apps using Node.js, NestJS,<br> TypeScript, PostgreSQL, Spring Boot, Java, Docker, Microservices & Kafka<br>🌱 Currently diving deep into AI, Agentic AI & Backend Engineering<br>🔭 Working on solving real-world problems <br>📫 Reach me at: mangoleshahid777@gmail.com<br>⚡ Fun fact: I debug faster with chai ☕ than with a debugger 😄 
 
 
 ## 🌐 Socials:
